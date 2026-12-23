@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://mlfundamentals.github.io/making-ai/sitemap.xml
+Sitemap: https://mlfundamentals.github.io/ai-structure/sitemap.xml
